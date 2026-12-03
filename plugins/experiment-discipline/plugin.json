@@ -1,0 +1,13 @@
+{
+  "name": "experiment-discipline",
+  "displayName": "Research Experiment Discipline",
+  "description": "Global research engineering guardrails and SOPs: pre-flight hardware/throughput checks, mandatory resource & cost estimation (time, GPU VRAM, tokens, disk), minimal causal debugging, and gate-driven experimentation.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Estimate the time, GPU VRAM, token, and disk cost before running this experiment",
+    "Design a Stage 0 smoke test and Stage 1 gate for this evaluation",
+    "Run a 1-step 2x2 isolation diagnosis for this training collapse"
+  ],
+  "author": "LRQ577",
+  "repository": "https://github.com/LRQ577/agent-workspace"
+}

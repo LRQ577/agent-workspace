@@ -1,0 +1,12 @@
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+.env.*
+*credentials*
+*secret*
+*.pem
+*.key
+__pycache__/
+*.pyc
